@@ -1,0 +1,9 @@
+url,status,content_length,response_time,contains_stock_data,title,timestamp
+https://finance.yahoo.com/quote/AAPL,200,1018032,0.253208,True,"Apple Inc. (AAPL) Stock Price, News, Quote &amp; History - Yahoo Finance",2026-12-26T11:24:55.764325
+https://finance.yahoo.com/quote/GOOGL,200,1017559,0.290577,True,"Alphabet Inc. (GOOGL) Stock Price, News, Quote &amp; History - Yahoo Finance",2026-12-26T11:24:56.225374
+https://finance.yahoo.com/quote/MSFT,200,1019808,0.202267,True,"Microsoft Corporation (MSFT) Stock Price, News, Quote &amp; History - Yahoo Finance",2026-12-26T11:24:56.576778
+https://finance.yahoo.com/quote/TSLA,200,1018237,0.208612,True,"Tesla, Inc. (TSLA) Stock Price, News, Quote &amp; History - Yahoo Finance",2026-12-26T11:24:56.886933
+https://www.psx.com.pk/,200,228518,3.38273,True,Pakistan Stock Exchange Limited -,2026-12-26T11:25:00.520857
+https://www.khadim.com/investor-relations,200,114,0.202428,False,,2026-12-26T11:25:00.724769
+https://httpbin.org/status/200,200,0,0.129709,False,,2026-12-26T11:25:00.855700
+https://httpbin.org/json,200,429,0.088858,False,,2026-12-26T11:25:00.945711
